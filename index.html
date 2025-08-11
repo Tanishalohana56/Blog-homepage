@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Modern Blog</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- FontAwesome CDN (free icons) -->
+  <script
+    src="https://kit.fontawesome.com/a076d05399.js"
+    crossorigin="anonymous"
+    defer
+  ></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo" aria-label="My Blog Logo">
+        My<span>Blog</span>
+      </div>
+
+      <!-- Hamburger for mobile -->
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav-menu" role="navigation">
+        <a href="#home" tabindex="0">Home</a>
+        <a href="#about" tabindex="0">About</a>
+        <a href="#blog" tabindex="0">Blog</a>
+        <a href="#contact" tabindex="0">Contact</a>
+      </nav>
+
+      <!-- Theme Toggle -->
+      <button id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero fade-in" aria-label="Featured blog post">
+    <div class="hero-overlay">
+      <img
+        src="Images/background.jpg"
+        alt="Ocean waves crashing on a tropical beach at sunset"
+      />
+      <div class="hero-text">
+        <h1>Discover the World – One Journey at a Time</h1>
+        <p>
+          Join us as we explore breathtaking destinations, hidden gems, and
+          unforgettable adventures across the globe.
+        </p>
+        <a href="#" class="btn" role="button" tabindex="0">Start Exploring</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="container fade-in" style="padding: 2rem 0;">
+    <h2>About Us</h2>
+    <p>
+      Welcome to MyBlog, your go-to source for travel tips, tech trends, lifestyle advice, and more.
+      We are passionate about sharing stories and insights to inspire your next adventure or project.
+    </p>
+  </section>
+
+  <!-- ===== BLOG POSTS SECTION ===== -->
+  <main class="container main-grid" id="blog">
+    <!-- Blog Posts Grid -->
+    <section class="posts" aria-label="Blog posts">
+      <!-- Post 1 -->
+      <article class="post slide-in-left" tabindex="0">
+        <img
+          src="Images/post1.jpg"
+          alt="Traveler standing on mountain cliff during sunrise"
+        />
+        <div class="post-content">
+          <h2>Top 10 Mountain Treks in 2025</h2>
+          <p>
+            From the Himalayas to the Andes, discover the most breathtaking
+            mountain hikes for thrill seekers.
+          </p>
+          <span class="date">Aug 10, 2025</span>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="post slide-in-right" tabindex="0">
+        <img
+          src="Images/post2.jpg"
+          alt="Futuristic AI robot with digital interface background"
+        />
+        <div class="post-content">
+          <h2>AI Trends That Will Shape the Next Decade</h2>
+          <p>
+            Explore the groundbreaking innovations in artificial intelligence
+            set to transform our world.
+          </p>
+          <span class="date">Aug 8, 2025</span>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="post slide-in-left" tabindex="0">
+        <img
+          src="Images/post3.jpg"
+          alt="Vast Sahara Desert with golden sand dunes under a clear blue sky"
+        />
+        <div class="post-content">
+          <h2>5 Habits for a More Productive Lifestyle</h2>
+          <p>
+            Experience the serene beauty of the Sahara Desert, where endless sand dunes meet the clear blue sky, inspiring peace and adventure.
+          </p>
+          <span class="date">Aug 5, 2025</span>
+        </div>
+      </article>
+
+      <!-- Post 4 -->
+      <article class="post slide-in-right" tabindex="0">
+        <img
+          src="Images/post4.jpg"
+           alt="Beautiful cherry blossom flowers in full bloom against a clear sky"
+/>
+        <div class="post-content">
+          <h2>Stunning Cherry Blossom Season: A Visual Delight</h2>
+
+          <p>
+  Experience the breathtaking beauty of cherry blossoms in full bloom, 
+  celebrating nature’s vibrant colors and peaceful moments.
+</p>
+
+          <span class="date">Aug 3, 2025</span>
+        </div>
+      </article>
+
+      <!-- Post 5 -->
+      <article class="post slide-in-left" tabindex="0">
+        <img
+          src="Images/post5.jpg"
+          alt="Traveler enjoying beach sunset with surfboard"
+        />
+        <div class="post-content">
+          <h2>Best Beach Destinations to Visit This Year</h2>
+          <p>
+            Plan your perfect getaway with these stunning beach locations from
+            around the globe.
+          </p>
+          <span class="date">Aug 1, 2025</span>
+        </div>
+      </article>
+
+      <!-- Post 6 -->
+      <article class="post slide-in-right" tabindex="0">
+        <img
+          src="Images/post6.jpg"
+          alt="Minimalist home office setup with computer and plants"
+        />
+        <div class="post-content">
+          <h2>How to Design a Minimalist Workspace</h2>
+          <p>
+            Declutter your desk, boost your creativity, and create a workspace
+            you’ll love.
+          </p>
+          <span class="date">Jul 30, 2025</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Sidebar -->
+    <aside
+      class="sidebar fade-in"
+      aria-label="Sidebar with search, categories, recent posts, and social links"
+    >
+      <!-- Search -->
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search..."
+          aria-label="Search blog posts"
+        />
+        <button id="searchBtn" aria-label="Search">🔍</button>
+      </div>
+
+      <!-- Categories -->
+      <nav class="sidebar-section" aria-label="Blog categories">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="tech.html">Tech</a></li>
+          <li><a href="lifestyle.html">Lifestyle</a></li>
+          <li><a href="food.html">Food</a></li>
+        </ul>
+      </nav>
+
+      <!-- Recent Posts -->
+      <nav class="sidebar-section" aria-label="Recent posts">
+        <h3>Recent Posts</h3>
+        <ul>
+          <li><a href="post1.html">How to Plan Your Dream Trip</a></li>
+          <li><a href="post2.html">Latest Tech Gadgets 2025</a></li>
+          <li><a href="post3.html">Healthy Lifestyle Tips</a></li>
+        </ul>
+      </nav>
+
+      <!-- Social -->
+      <div
+        class="sidebar-section social-links"
+        aria-label="Social media links"
+      >
+        <h3>Follow Us</h3>
+        <a
+          href="https://example.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit our website"
+          >🌐</a
+        >
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          >📸</a
+        >
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section
+    id="contact"
+    class="container fade-in"
+    style="padding: 2rem 0;"
+    aria-label="Contact information"
+  >
+    <h2>Contact Us</h2>
+    <p>
+      Have questions or want to get in touch? Reach out via email or phone, or
+      follow us on social media.
+    </p>
+    <p>Email: <a href="mailto:contact@myblog.com">contact@myblog.com</a></p>
+    <p>Phone: <a href="tel:+1234567890">+123 456 7890</a></p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer fade-in" role="contentinfo">
+    <div class="container footer-content">
+      <p>&copy; 2025 MyBlog. All Rights Reserved.</p>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#" tabindex="0">Privacy Policy</a>
+        <a href="#" tabindex="0">Terms</a>
+        <a href="#" tabindex="0">Contact</a>
+      </nav>
+
+      <address class="footer-contact">
+        <p>
+          Email: <a href="mailto:contact@myblog.com">contact@myblog.com</a>
+        </p>
+        <p><a href="tel:+1234567890">+123 456 7890</a></p>
+      </address>
+    </div>
+  </footer>
+</body>
+</html>
